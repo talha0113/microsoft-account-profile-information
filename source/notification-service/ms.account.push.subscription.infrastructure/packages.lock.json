@@ -44,11 +44,11 @@
       },
       "Microsoft.Extensions.Configuration.Abstractions": {
         "type": "Direct",
-        "requested": "[10.0.13, )",
-        "resolved": "10.0.13",
-        "contentHash": "DY4C2qzTt2lOIY3VoscBH/TCwTolI5DKOfgJLuI+k1QUvRNT5vTMS58AOerNiihdVRStO0wEpLeRWA8jytzHBQ==",
+        "requested": "[11.0.1, )",
+        "resolved": "11.0.1",
+        "contentHash": "CI0iTr43i1xSmieuS8CqlQ/8zDM8vqMaa2j7kIM7yAodxqVuC+t8J1B9WCqbJ7EGOMwSWg0lQVAP6xAANuVuVg==",
         "dependencies": {
-          "Microsoft.Extensions.Primitives": "10.0.13"
+          "Microsoft.Extensions.Primitives": "11.0.1"
         }
       },
       "Newtonsoft.Json": {
@@ -114,8 +114,8 @@
       },
       "Microsoft.Extensions.DependencyInjection.Abstractions": {
         "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "a2c4Kp55miXT6G+DSb75pczXQJHgNMzPyZEyMxrrKxuQrgvctcDWJWD9fVe/uGbQdu4Z0c3B7AVKp1DXmD64nQ=="
+        "resolved": "11.0.1",
+        "contentHash": "mvuQFlzKlwR+g6igrL1So6G1IpOCDwbAHe46fMoynN1nE9G9QS8v6AZYiefkUYS0wq91kr69AgMufn0MuvvDig=="
       },
       "Microsoft.Extensions.DependencyModel": {
         "type": "Transitive",
@@ -170,8 +170,8 @@
       },
       "Microsoft.Extensions.Primitives": {
         "type": "Transitive",
-        "resolved": "10.0.13",
-        "contentHash": "ZjTwxzhiw2TMEzIbUDkMF0dfDB2I4NQgIfKD0ELu9/5Mk+SRGdKZcD0/lvBrRCAPo6KN2r0BW86MRancoyJkoA=="
+        "resolved": "11.0.1",
+        "contentHash": "zaBYNedf9nbR/cezCxCbkvAanHcvonSnqZLnp0NbcxrRF4QrweXNVcJdzYgDdy17GjB8hu3D4sMWb0IOw+lh4Q=="
       },
       "Microsoft.Identity.Client": {
         "type": "Transitive",
@@ -267,7 +267,7 @@
       "ms.account.push.subscription.core": {
         "type": "Project",
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection": "[11.0.0, )",
+          "Microsoft.Extensions.DependencyInjection": "[11.0.1, )",
           "Scrutor": "[7.0.0, )",
           "ms.account.push.subscription.domain": "[1.0.0, )"
         }
@@ -277,11 +277,11 @@
       },
       "Microsoft.Extensions.DependencyInjection": {
         "type": "CentralTransitive",
-        "requested": "[11.0.0, )",
-        "resolved": "11.0.0",
-        "contentHash": "KygQMITBDDPXw7+AAgdwQvVAaTXuDsc1iCAuvhO73ERxKX+d92cdbgZmpoYF7DIUq2hfs/yO2KD87uIreRy3MA==",
+        "requested": "[11.0.1, )",
+        "resolved": "11.0.1",
+        "contentHash": "jP60yZEsYAVbGHSGHF8oi/QBdDo+X1D0iH21/19Wv5BcUxhCILwjNS3qMAn+IDLiAceN9wXCvBx1VWUaT6Z4YQ==",
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "11.0.0"
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "11.0.1"
         }
       },
       "Scrutor": {
