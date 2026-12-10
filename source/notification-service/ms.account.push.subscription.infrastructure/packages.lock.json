@@ -32,9 +32,9 @@
       },
       "Microsoft.Azure.Cosmos": {
         "type": "Direct",
-        "requested": "[3.64.0, )",
-        "resolved": "3.64.0",
-        "contentHash": "4aXl5AgXiLMR7Y1/XPYcNsfjSub8hffiNAvcfOtKrLVLGW2sD6aYvEhjv0tWiBeokBzIwtKK2lQYi0JsGUsqzA==",
+        "requested": "[3.65.0, )",
+        "resolved": "3.65.0",
+        "contentHash": "NczROOIMAO/cxZpg66U3jMKZen4jtLw/Ri0wM845JeTPC3Drb4EnccJyKPJJ8J7hSliCvXKEBJIVgC8ookpqxQ==",
         "dependencies": {
           "Azure.Core": "1.44.1",
           "Microsoft.Bcl.AsyncInterfaces": "6.0.0",
