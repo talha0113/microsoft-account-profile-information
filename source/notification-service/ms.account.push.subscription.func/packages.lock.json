@@ -14,9 +14,9 @@
       },
       "Microsoft.Azure.Cosmos": {
         "type": "Direct",
-        "requested": "[3.64.0, )",
-        "resolved": "3.64.0",
-        "contentHash": "4aXl5AgXiLMR7Y1/XPYcNsfjSub8hffiNAvcfOtKrLVLGW2sD6aYvEhjv0tWiBeokBzIwtKK2lQYi0JsGUsqzA==",
+        "requested": "[3.65.0, )",
+        "resolved": "3.65.0",
+        "contentHash": "NczROOIMAO/cxZpg66U3jMKZen4jtLw/Ri0wM845JeTPC3Drb4EnccJyKPJJ8J7hSliCvXKEBJIVgC8ookpqxQ==",
         "dependencies": {
           "Azure.Core": "1.44.1",
           "Microsoft.Bcl.AsyncInterfaces": "6.0.0",
@@ -1004,7 +1004,7 @@
           "Azure.Identity": "[1.21.0, )",
           "Azure.Storage.Queues": "[12.28.2, )",
           "Lib.AspNetCore.WebPush": "[2.2.2, )",
-          "Microsoft.Azure.Cosmos": "[3.64.0, )",
+          "Microsoft.Azure.Cosmos": "[3.65.0, )",
           "Microsoft.Extensions.Configuration.Abstractions": "[11.0.1, )",
           "Newtonsoft.Json": "[13.0.4, )",
           "WebPush": "[1.0.13, )",
